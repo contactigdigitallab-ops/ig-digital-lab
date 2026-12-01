@@ -1,5 +1,5 @@
 // Optional: set this to your verified Formspree endpoint, e.g. https://formspree.io/f/REAL_ID
-const FORM_ENDPOINT = '';
+const FORM_ENDPOINT = 'https://formspree.io/f/mvkaepyr';
 let language='tr';const lang=document.querySelector('#lang'),menu=document.querySelector('#menu'),nav=document.querySelector('#nav'),form=document.querySelector('#contact-form'),status=document.querySelector('#status'),submit=document.querySelector('#submit');
 function translate(){document.documentElement.lang=language;document.querySelectorAll('[data-tr][data-en]').forEach(el=>el.textContent=el.dataset[language]);lang.textContent=language==='tr'?'EN':'TR';if(FORM_ENDPOINT){submit.textContent=language==='tr'?'Teklif gönder ↗':'Send inquiry ↗';status.textContent='';}}
 lang.addEventListener('click',()=>{language=language==='tr'?'en':'tr';translate()});menu.addEventListener('click',()=>{menu.setAttribute('aria-expanded',String(nav.classList.toggle('open')))});nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');menu.setAttribute('aria-expanded','false')}));
